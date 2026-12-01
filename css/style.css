@@ -1321,11 +1321,12 @@ textarea.form-control {
   }
 
   .nav-menu {
-    position: fixed;
-    top: 70px;
+    position: absolute;
+    top: 100%;
     left: -100%;
     width: 100%;
     height: calc(100vh - 70px);
+    overflow-y: auto;
     background-color: var(--bg-white);
     flex-direction: column;
     padding: 30px 20px;
@@ -1333,6 +1334,7 @@ textarea.form-control {
     box-shadow: var(--shadow-lg);
     transition: var(--transition);
     align-items: flex-start;
+    z-index: 999;
   }
 
   .nav-menu.active {
